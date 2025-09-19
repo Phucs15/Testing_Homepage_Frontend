@@ -1,0 +1,14 @@
+{
+  "nodes": [
+    {
+      "id": "src/screen/HomePage/sections/Homepage.jsx",
+      "label": "Homepage",
+      "routes": [
+        "/"
+      ],
+      "dataModelId": "18:8",
+      "isRoot": true
+    }
+  ],
+  "edges": []
+}
