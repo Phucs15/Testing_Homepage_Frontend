@@ -8,15 +8,17 @@ export const AuctionCategoriesSection = () => {
 
     return (
         <section className="w-full relative translate-y-[-1rem] animate-fade-in opacity-0 [--animation-delay:200ms]">
-            <div className="flex flex-col gap-4">
-                <h2 className="[font-family:'Inter',Helvetica] font-bold text-[#d6482c] text-xl tracking-[0] leading-[51px] whitespace-nowrap">
+            <div className="flex flex-col gap-3 sm:gap-4">
+                {/* Heading */}
+                <h2 className="font-inter font-bold text-[#d6482c] text-lg sm:text-xl md:text-2xl leading-snug sm:leading-7 md:leading-8">
                     Key Features
                 </h2>
 
-                <div className="flex items-center gap-4">
+                {/* Features List */}
+                <div className="flex flex-wrap items-center gap-3 sm:gap-4">
                     {keyFeatures.map((feature, index) => (
                         <React.Fragment key={index}>
-                            <div className="[font-family:'Inter',Helvetica] font-normal text-white text-lg tracking-[0] leading-[51px] whitespace-nowrap">
+                            <div className="font-inter font-normal text-white text-sm sm:text-base md:text-lg leading-snug sm:leading-7 md:leading-8">
                                 {feature}
                             </div>
                             {index < keyFeatures.length - 1 && (
