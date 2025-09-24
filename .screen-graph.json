@@ -1,8 +1,8 @@
 {
   "nodes": [
     {
-      "id": "src/screen/HomePage/sections/Homepage.jsx",
-      "label": "Homepage",
+      "id": "src/screen/HomePage/sections/Homepage1.jsx",
+      "label": "Homepage1",
       "routes": [
         "/"
       ],
