@@ -11,7 +11,7 @@ export default function Body() {
                 title: (
                     <>
                         <span className="font-semibold text-white">Accelerate, Elevate, and </span>
-                        <span className="font-semibold text-[#d6482c]">Innovate!</span>
+                        <span className="font-semibold text-[#FF3B30]">Innovate!</span>
                     </>
                 ),
                 description:
@@ -21,7 +21,7 @@ export default function Body() {
                 title: (
                     <>
                         <span className="font-semibold text-white">Discover Rare </span>
-                        <span className="font-semibold text-[#d6482c]">Treasures!</span>
+                        <span className="font-semibold text-[#FF3B30]">Treasures!</span>
                     </>
                 ),
                 description: "From luxury watches to fine art, bid on exclusive items every day!",
@@ -30,7 +30,7 @@ export default function Body() {
                 title: (
                     <>
                         <span className="font-semibold text-white">Join the Future of </span>
-                        <span className="font-semibold text-[#d6482c]">Auctions!</span>
+                        <span className="font-semibold text-[#FF3B30]">Auctions!</span>
                     </>
                 ),
                 description: "Experience fast, secure, and exciting bidding like never before.",
@@ -149,7 +149,7 @@ export default function Body() {
                 {description}
             </p>
             <div className="mt-8 sm:mt-12 md:mt-[104px]">
-                <Button size="lg" className="rounded-[29px] bg-[#d6482c] hover:bg-[#b83d29]">
+                <Button size="lg" className="rounded-[29px] bg-[#FF3B30] hover:bg-[#FF3B30]">
                     Check Auctions
                 </Button>
             </div>
@@ -193,7 +193,7 @@ export default function Body() {
             <CardHeader>
                 <CardTitle className="text-2xl sm:text-3xl md:text-4xl font-bold">
                     <span className="text-white">{slide.titleWhite}</span>
-                    <span className="text-[#d6482c]">{slide.titleRed}</span>
+                    <span className="text-[#FF3B30]">{slide.titleRed}</span>
                 </CardTitle>
                 <CardDescription className="text-gray-200 text-base sm:text-lg">
                     {slide.description}
@@ -203,7 +203,7 @@ export default function Body() {
             <CardContent>
                 {/* Key Features */}
                 <div className="mb-6">
-                    <h3 className="font-semibold text-[#d6482c] mb-2">Key Features</h3>
+                    <h3 className="font-semibold text-[#FF3B30] mb-2">Key Features</h3>
                     <ul className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm sm:text-base">
                         {slide.features.map((f, i) => (
                             <li key={i} className="flex items-center">
@@ -217,7 +217,7 @@ export default function Body() {
 
                 {/* Auction Highlights */}
                 <div>
-                    <h3 className="font-semibold text-[#d6482c] mb-2">Auction Highlights</h3>
+                    <h3 className="font-semibold text-[#FF3B30] mb-2">Auction Highlights</h3>
                     <ul className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm sm:text-base">
                         {slide.highlights.map((h, i) => (
                             <li key={i} className="flex items-center">
@@ -231,7 +231,7 @@ export default function Body() {
             <CardFooter>
                 <Button
                     size="lg"
-                    className="rounded-[29px] bg-[#d6482c] hover:bg-[#b83d26] text-white font-semibold"
+                    className="rounded-[29px] bg-[#FF3B30] hover:bg-[#b83d26] text-white font-semibold"
                 >
                     Bid In Auction
                 </Button>
@@ -268,7 +268,7 @@ export default function Body() {
                                 onClick={() => setCurrent(i)}
                                 aria-label={`Go to slide ${i + 1}`}
                                 className={`rounded-full transition-all ${
-                                    i === current ? "w-2 h-4 bg-[#d6482c]" : "w-2 h-2 bg-white"
+                                    i === current ? "w-2 h-4 bg-[#FF3B30]" : "w-2 h-2 bg-white"
                                 }`}
                             />
                         ))}

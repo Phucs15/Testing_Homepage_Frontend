@@ -75,7 +75,7 @@ export default function Header({ active = "home", onLogin, onRegister }) {
                                 onClick={(e) => handleNavClick(e, item.href)}
                                 className={`font-semibold text-sm md:text-[17px] transition-colors ${
                                     isActive
-                                        ? "text-[#d6482c]"
+                                        ? "text-[#FF3B30]"
                                         : "text-[#394149] hover:text-[#d6482c]"
                                 }`}
                                 aria-current={isActive ? "page" : undefined}
@@ -101,7 +101,7 @@ export default function Header({ active = "home", onLogin, onRegister }) {
                     <div className="hidden md:flex items-center gap-3">
                         <Button
                             onClick={onLogin}
-                            className="bg-[#d6482c] hover:bg-[#b83d26] text-white font-medium text-sm md:text-[17px] px-4 md:px-[18px] py-2 rounded-[29px] h-auto"
+                            className="bg-[#FF3B30] hover:bg-[#b83d26] text-white font-medium text-sm md:text-[17px] px-4 md:px-[18px] py-2 rounded-[29px] h-auto"
                         >
                             Login
                         </Button>
@@ -150,7 +150,7 @@ export default function Header({ active = "home", onLogin, onRegister }) {
                                         onClick={(e) => handleNavClick(e, item.href)}
                                         className={`block rounded-md px-3 py-2 font-semibold text-sm transition-colors ${
                                             isActive
-                                                ? "text-[#d6482c] bg-gray-50"
+                                                ? "text-[#FF3B30] bg-gray-50"
                                                 : "text-[#394149] hover:text-[#d6482c] hover:bg-gray-50"
                                         }`}
                                         aria-current={isActive ? "page" : undefined}
@@ -169,7 +169,7 @@ export default function Header({ active = "home", onLogin, onRegister }) {
                                     setOpen(false);
                                     onLogin?.();
                                 }}
-                                className="bg-[#d6482c] hover:bg-[#b83d26] text-white font-medium text-sm px-4 py-2 rounded-[29px] h-auto"
+                                className="bg-[#FF3B30] hover:bg-[#b83d26] text-white font-medium text-sm px-4 py-2 rounded-[29px] h-auto"
                             >
                                 Login
                             </Button>

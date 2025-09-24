@@ -53,7 +53,7 @@ export default function Footer({
                                 key={l.text}
                                 href="#"
                                 onClick={(e) => e.preventDefault()}
-                                className="font-medium text-[#394149] text-sm sm:text-base hover:text-[#d6482c] transition-colors"
+                                className="font-medium text-[#394149] text-sm sm:text-base hover:text-[#FF3B30] transition-colors"
                             >
                                 {l.text}
                             </a>
@@ -64,7 +64,7 @@ export default function Footer({
 
                     {/* Socials */}
                     <div className="flex flex-col items-center gap-2">
-                        <h3 className="font-semibold text-[#d6482c] text-base sm:text-lg text-center">
+                        <h3 className="font-semibold text-[#FF3B30] text-base sm:text-lg text-center">
                             Social Accounts
                         </h3>
                         <div className="flex items-center gap-2.5">
